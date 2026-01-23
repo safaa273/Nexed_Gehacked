@@ -198,7 +198,8 @@ tbody tr:last-child td{
   display: block;
 }
 
-@media (max-width: 900px){
+@media (width <= 900px)
+{
   .content{
     grid-template-columns: 1fr;
   }
