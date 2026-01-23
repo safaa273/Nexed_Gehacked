@@ -1,82 +1,174 @@
-{
-    background-color: #f1f1f1;
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-.over{
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    object-fit: cover;
-    background-color: white;
-    width: 300px;
-    align-items: center;
+body {
+  margin: 0;
+  background-color: #f1f1f1;
 }
 
-.navbar{
-    background-color: darkblue;
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 20px;
-    height: 50px;
+
+.navbar {
+  background-color: #0b1c3d;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 60px;
 }
 
-.logo{
-    height: 30px;
+.logo {
+  height: 28px;
 }
 
-.navlinks{
-list-style: none;
-display: flex;
-gap: 25px;
-margin: 0;
-padding: 0;
+.navlinks {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
 }
 
-.navlinks a{
-    color: white;
-    text-decoration: none;
-    font-weight: 500;
-    display: flex;
-    align-items: center;
-    gap: 6px;
+.navlinks a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 6px;
 }
 
-.navlinks a:hover{
-text-decoration: underline;
+.navlinks a img {
+  height: 14px;
 }
 
-.nav-right{
-    display: flex;
-    align-items: center;
-    gap: 15px;
+.navlinks a.active {
+  background: white;
+  color: #0b1c3d;
 }
 
-.level{
-    background-color: #5ed1f3;
-    color: white;
-    padding: 6px 12px;
-    border-radius: 6px;
-    font-size: 14px;
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
 }
 
-.icons span{
-    font-size: 20px;
-    cursor: pointer;
+
+.level {
+  background-color: #1dd1a1;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 90px;
 }
+
+.progress {
+  width: 100%;
+  height: 4px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  width: 3%;
+  height: 100%;
+  background: white;
+}
+
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.credits {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.credits img {
+  height: 20px;
+}
+
+.nummer {
+  font-size: 13px;
+  margin-top: 0;
+}
+
+.profile {
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+.boven {
+  margin: 24px auto 16px;
+  max-width: 1100px;
+  padding: 0 24px;
+  font-size: 28px;
+}
+
+.main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+}
+
+
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.firsthalf {
+  flex: 2;
+  padding: 16px;
+}
+
+.secondhalf {
+  flex: 1;
+  padding: 20px;
+}
+
+.over {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  text-align: center;
+}
+
+.over img {
+  width: 100%;
+  max-width: 220px;
+}
+
 
 table {
-    background-color: white;
+  width: 100%;
   border-collapse: collapse;
-  font-family: Arial, sans-serif;
-  text-align: left;
 }
 
 th {
-  font-weight: normal;
-  color: #555;
+  font-weight: 600;
+  color: #666;
   padding: 12px;
   border-bottom: 2px solid #eee;
 }
@@ -87,53 +179,37 @@ td {
   color: #333;
 }
 
+.busy {
+  color: #3498db;
+  font-weight: 600;
+}
+
+.waiting {
+  color: #f39c12;
+  font-weight: 600;
+}
+
+.done {
+  color: #2ecc71;
+  font-weight: 600;
+}
+
 .btn {
   padding: 6px 12px;
-  border: none;
   border-radius: 6px;
+  font-size: 13px;
+  border: none;
   cursor: pointer;
-  font-size: 14px;
-  color: white;
 }
 
 .btn.green {
-  background-color: #4CAF50;
+  background: #1dd1a1;
+  color: white;
 }
 
-.btn.green:hover {
-  background-color: #45a049;
+.btn.outline {
+  background: white;
+  border: 1px solid #1dd1a1;
+  color: #1dd1a1;
 }
 
-.info{
-    align-items: center;
-}
-
-.boven{
-  display: block;
-  text-align: left;
-  margin: 20px 40px 10px;
-  font-size: 28px;
-}
-
-.container{
-    display: flex;
-    align-items: flex-start;
-    gap: 20px;
-}
-
-.firsthalf{
-    flex: 2;
-    display: flex;
-    align-items:flex-start;
-    padding: 10px;
-}
-
-.main{
-    display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 40px;
-  width: 100%;
-  padding: 0 40px;
-  box-sizing: border-box;
-}

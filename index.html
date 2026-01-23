@@ -1,81 +1,100 @@
 <!DOCTYPE html>
+<html lang="nl">
 <head>
-    <title>bit academy</title>
-    <link href="style.css" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <title>bit academy</title>
+  <link href="style.css" rel="stylesheet">
 </head>
 
 <body>
-    <nav class="navbar">
-        <div class="logo">
-            <img src="logo_white.png" alt="logo" class="logo">
-        </div>
-        <ul class="navlinks">
-            <li><a href="#"><i><img src="home_icon.png" alt="home" class="logo"></i> Home</a></li>
-            <li><a href="#"><i class="icon"><img src="universe_icon.png" alt="Universe" class="logo"></i> Universe</a></li>
-            <li><a href="#"><i class="icon"><img src="reviews_icon.png" alt="star" class="logo"></i> Reviews</a></li>
-            <li><a href="#"><i class="icon"><img src="feedback_icon.png" alt="feedback_icon" class="logo"></i> 1:1's</a></li>
-            <li><a href="#"><i class="icon"><img src="doelen_icon.png" alt="doelen" class="logo"></i> Doelen</a></li>
-            <li><a href="#"><i class="icon"><img src="leaderboard_icon.png" alt="Leaderboard" class="logo"></i> Leaderboard</a></li>
-            <li><a href="#"><i class="icon"><img src="meer_icon.png" alt="meer" class="logo"></i> Meer</a></li>
-        </ul>
-        <div class="nav-right">
-            <div class="level">Level 14 - 3%</div>
-            <div class="icons">
-                <span><img src="credits_icon.png" alt="credits" class="logo"></span><span class="nummer">3</span>
-                <span><img src="profile.png" alt="profile" class="logo"></span>
-            </div>
-        </div>
-        </nav>
 
-       
-        <h1 class="boven">1:1's</h1>
-<div class="main">
-        <div class="firsthalf">
+<nav class="navbar">
+  <div class="logo-wrap">
+    <img src="logo_white.png" alt="logo" class="logo">
+  </div>
 
-        <div class="container">
-            <table class="info">
-    <thead>
-      <tr>
-        <th>Coach</th>
-        <th>Gecreëerd</th>
-        <th>Voltooid</th>
-        <th>Status</th>
-        <th></th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Bob, de Coach</td>
-        <td>26 minuten geleden</td>
-        <td>-</td>
-        <td>Bezig</td>
-        <td><button class="btn green">Vul in</button></td>
-      </tr>
-      <tr>
-        <td>Bob, de Coach</td>
-        <td>16 uur geleden</td>
-        <td>-</td>
-        <td>Wachten op Coach</td>
-      </tr>
-      <tr>
-        <td>Mo, Hulpcoach</td>
-        <td>60 dagen geleden</td>
-        <td>42 dagen geleden</td>
-        <td>Afgerond</td>
-        <td><button class="btn green">Bekijk</button></td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-</div>
-        <div class="secondhalf">
-    <div class="over">
-        <h1>over 1:1's</h1>
-        <p>
-            Om jouw groei in beeld te krijgen voer je samen met je coach 1-op-1 gesprekken. Tijdens een 1:1 gesprek bespreek je samen met je coach je huidige vaardigheden en kies je nieuwe vaardigheden en kies je uit om aan te werken. Zo zorgen we samen dat je groeit.
-        </p>
-        <img src="growth.png" alt="growth">
+  <ul class="navlinks">
+    <li><a href="#"><img src="home_icon.png" alt="">Home</a></li>
+    <li><a href="#"><img src="universe_icon.png" alt="">Universe</a></li>
+    <li><a href="#"><img src="reviews_icon.png" alt="">Reviews</a></li>
+    <li><a href="#" class="active"><img src="feedback_icon.png" alt="">1:1's</a></li>
+    <li><a href="#"><img src="doelen_icon.png" alt="">Doelen</a></li>
+    <li><a href="#"><img src="leaderboard_icon.png" alt="">Leaderboard</a></li>
+    <li><a href="#"><img src="meer_icon.png" alt="">Meer</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <div class="level">
+      <span>Level 14</span>
+      <div class="progress">
+        <div class="progress-bar"></div>
+      </div>
     </div>
+
+    <div class="icons">
+      <div class="credits">
+        <img src="credits_icon.png" alt="credits">
+        <span class="nummer">3</span>
+      </div>
+      <img src="profile.png" alt="profile" class="profile">
+    </div>
+  </div>
+</nav>
+
+<h1 class="boven">1:1's</h1>
+
+<div class="main">
+
+  <div class="card firsthalf">
+    <table class="info">
+      <thead>
+        <tr>
+          <th>Coach</th>
+          <th>Gecreëerd</th>
+          <th>Voltooid</th>
+          <th>Status</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bob, de Coach</td>
+          <td>26 minuten geleden</td>
+          <td>-</td>
+          <td class="busy">Bezig</td>
+          <td><button class="btn green">Vul in</button></td>
+        </tr>
+        <tr>
+          <td>Bob, de Coach</td>
+          <td>16 uur geleden</td>
+          <td>-</td>
+          <td class="waiting">Wachten op Coach</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Mo, Hulpcoach</td>
+          <td>60 dagen geleden</td>
+          <td>42 dagen geleden</td>
+          <td class="done">Afgerond</td>
+          <td><button class="btn outline">Bekijk</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card secondhalf">
+    <div class="over">
+      <h2>Over 1:1's</h2>
+      <p>
+        Om jouw groei in beeld te krijgen voer je samen met je coach 1-op-1 gesprekken.
+        Tijdens een 1:1 gesprek bespreek je samen met je coach je huidige vaardigheden
+        en kies je nieuwe vaardigheden om aan te werken. Zo zorgen we samen dat je groeit.
+      </p>
+      <img src="growth.png" alt="growth">
+    </div>
+  </div>
+
 </div>
-</div>
+
 </body>
+</html>
