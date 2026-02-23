@@ -195,22 +195,20 @@ tbody tr:last-child td{
   display:block;
 }
 
-
-@media (max-width:1000px){
-
-  .content{
-    flex-direction:column;
+@media (width <= 1000px) {
+  .content {
+    flex-direction: column;
   }
 
-  .infocard{
-    width:100%;
+  .infocard {
+    width: 100%;
   }
 
-  .topbar__nav{
-    display:none;
+  .topbar__nav {
+    display: none;
   }
 
-  .page{
-    width:90%;
+  .page {
+    width: 90%;
   }
 }
