@@ -55,7 +55,7 @@ body{
 }
 
 .navitem--active{
-  background:#d9f2ea;
+  background:#fff;
   color:#0b0f78;
 }
 
@@ -161,7 +161,7 @@ tbody tr:last-child td{
 }
 
 .btn{
-  background:#57b894;
+  background:#64b396;
   color:white;
   text-decoration:none;
   padding:8px 18px;
